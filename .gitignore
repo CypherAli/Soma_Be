@@ -18,3 +18,8 @@ node_modules
 # Local server logs and temporary QA process output.
 *.log
 /tmp/
+
+# Claude Code local state
+/.claude/worktrees/
+/.claude/settings.local.json
+/CLAUDE.local.md
